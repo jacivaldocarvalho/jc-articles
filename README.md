@@ -1,18 +1,18 @@
-# Artigos técnicos
+# Technical Articles
 
-![Português](https://img.shields.io/badge/idioma-pt--BR-blue)
+![Portuguese](https://img.shields.io/badge/language-pt--BR-blue)
 ![English](https://img.shields.io/badge/language-en-blue)
 [![Validate articles](https://github.com/jacivaldocarvalho/jc-articles/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/jacivaldocarvalho/jc-articles/actions/workflows/validate.yml)
 
-Reúno aqui meus artigos sobre engenharia de backend, arquitetura de software, infraestrutura, redes, automação e temas relacionados. Escrevo em português e inglês para compartilhar decisões técnicas, experiências e aprendizados dos projetos que desenvolvo.
+I share my articles on backend engineering, software architecture, infrastructure, networking, automation, and related topics here. I write in Portuguese and English about technical decisions, experiences, and lessons learned from the projects I develop.
 
-## Da infraestrutura à engenharia de backend
+## From Infrastructure to Backend Engineering
 
-Uma série sobre a construção e a evolução de aplicações backend, conectando desenvolvimento de software à minha experiência em infraestrutura e operações.
+A series on building and evolving backend applications, connecting software development with my experience in infrastructure and operations.
 
-### Parte 01 — Arquitetura de software e evolução arquitetural
+### Part 01 — Software Architecture and Evolution
 
-- [Ler em português](articles/pt-BR/da-infraestrutura-a-engenharia-de-backend-parte-01/index.md)
+- [Read in Portuguese](articles/pt-BR/da-infraestrutura-a-engenharia-de-backend-parte-01/index.md)
 - [Read in English](articles/en/from-infrastructure-to-backend-engineering-part-01/index.md)
 
 ## Author
